@@ -1,0 +1,24 @@
+
+@media (max-width: 991px) {
+    .hero-text-box h1 {
+        font-size: 32px;
+    }
+    
+    .hero-section {
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-text-box h1 {
+        font-size: 24px;
+    }
+    
+    .hero-text-box {
+        padding: 20px 25px;
+    }
+    
+    .info-card {
+        padding: 20px;
+    }
+}
